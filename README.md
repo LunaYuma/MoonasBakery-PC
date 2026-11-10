@@ -1,40 +1,41 @@
 <p align="center">
-  <img src="MoonasBakery-croissant.png" width="160" alt="Moona's Bakery croissant">
+  <img src="MoonasBakery-croissant.png" width="140" alt="Moona's Bakery croissant">
 </p>
 
 <h1 align="center">Moona's Bakery</h1>
 
 <p align="center">
-  <b>A free mod menu for Sky: Children of the Light on PC, baked fresh by yours truly.</b>
+  <i>A free mod menu for Sky: Children of the Light on PC, baked fresh by yours truly.</i>
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/LunaYuma/MoonasBakery-Sky?style=for-the-badge&label=latest&color=8b5e3c&labelColor=3b2a20" alt="Latest release"></a>
-  <a href="../../releases"><img src="https://img.shields.io/github/downloads/LunaYuma/MoonasBakery-Sky/total?style=for-the-badge&label=downloads&color=c98f5b&labelColor=3b2a20" alt="Downloads"></a>
-  <img src="https://img.shields.io/badge/Sky-0.35.2.426499-e8c9a0?style=for-the-badge&labelColor=3b2a20" alt="Sky version">
-  <img src="https://img.shields.io/badge/Windows-Steam-8b5e3c?style=for-the-badge&logo=windows&logoColor=white&labelColor=3b2a20" alt="Windows, Steam">
-  <img src="https://img.shields.io/badge/price-free%20forever-c98f5b?style=for-the-badge&labelColor=3b2a20" alt="Free forever">
+  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/LunaYuma/MoonasBakery-Sky?style=for-the-badge&label=Download&logo=github&color=8b5e3c&labelColor=3b2a20" alt="Download"></a>
+  <a href="https://discord.gg/xpdDNs3nga"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=3b2a20" alt="Join the Discord"></a>
+  <a href="https://ko-fi.com/moonasbakery"><img src="https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20croissant-c98f5b?style=for-the-badge&logo=kofi&logoColor=white&labelColor=3b2a20" alt="Buy me a croissant on Ko-fi"></a>
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>Download</b></a>
-  &nbsp;&bull;&nbsp;
-  <a href="#a-peek-inside"><b>Screenshots</b></a>
+  <a href="../../releases"><img src="https://img.shields.io/github/downloads/LunaYuma/MoonasBakery-Sky/total?style=flat-square&label=Downloads&color=c98f5b&labelColor=3b2a20" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/Sky-0.35.2.426499-e8c9a0?style=flat-square&labelColor=3b2a20" alt="Sky version">
+  <img src="https://img.shields.io/badge/Steam-Windows-8b5e3c?style=flat-square&logo=steam&logoColor=white&labelColor=3b2a20" alt="Steam, Windows">
+  <img src="https://img.shields.io/badge/Price-Free%20forever-c98f5b?style=flat-square&labelColor=3b2a20" alt="Free forever">
+</p>
+
+<p align="center">
+  <a href="#Couple peeks"><b>Screenshots</b></a>
   &nbsp;&bull;&nbsp;
   <a href="#how-to-use-it"><b>How to use it</b></a>
-  &nbsp;&bull;&nbsp;
-  <a href="https://discord.gg/xpdDNs3nga"><b>Discord</b></a>
   &nbsp;&bull;&nbsp;
   <a href="../../issues"><b>Report a bug</b></a>
 </p>
 
 > [!IMPORTANT]
-> **Moona's Bakery is free. It always has been.** If you paid for it, you got scammed!!
-> The only official places are this repo and my [Discord](https://discord.gg/xpdDNs3nga).
+> **Moona's Bakery is free. It always has been.** If you paid for it, you got scammed!! Only get it from this repo or my [Discord](https://discord.gg/xpdDNs3nga).
+>
+> Works with Sky **0.35.2.426499** (Steam, Windows). When Sky updates, I'll know! Just wait for a new release.
 
-> [!NOTE]
-> Works with Sky **0.35.2.426499** (Steam, Windows).
-> If Sky has updated since then, I will know! So you only have to wait for a new release!
+---
+
 
 ---
 
@@ -43,56 +44,77 @@
 <table>
   <tr>
     <td width="33%" valign="top">
+      <h3>Outfits <sup>NEW</sup></h3>
+      Save your outfits with a name, drag them into any order, and wear any of them in one click. Clothes and dyes!
+    </td>
+    <td width="33%" valign="top">
+      <h3>Social <sup>NEW</sup></h3>
+      Everyone in your level in one list. Teleport to them, Watch them, or keep a friendship offer up for as long as you want.
+    </td>
+    <td width="33%" valign="top">
+      <h3>Speaks your language <sup>NEW</sup></h3>
+      10 languages, and a search bar that jumps straight to any feature. Dark mode and a size slider are in Settings.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
       <h3>Candle Runs</h3>
-      A semi-auto run that goes realm by realm. It lights candles, burns plants and grabs dyes. Solo, or with Friends!
+      A semi-auto run that goes realm by realm. It lights candles (the red one too!), burns plants and grabs dyes. Solo, or with Friends!
     </td>
-    <td width="33%" valign="top">
+    <td valign="top">
       <h3>Nearby &amp; ESP</h3>
-      A numbered list of everything around you, with matching markers that turn into pointers when they're off-screen.
+      A numbered list of everything around you, with matching tags, pile counts, spirit names, and pointers when things are off-screen.
     </td>
-    <td width="33%" valign="top">
-      <h3>Portable Closet</h3>
-      Open the closets from anywhere, with a reach slider so it only grabs what you want.
+    <td valign="top">
+      <h3>Camera &amp; tricks</h3>
+      Free Cam, Lock Camera Position, Jesus Mode to walk on water, and Winged Light drops (real, fake, or shared).
     </td>
   </tr>
   <tr>
     <td valign="top">
       <h3>Teleport</h3>
-      Every level, the Aviary portals, your own saved spots, and <b>Watch</b> to follow another player's camera.
+      Every level, the Aviary portals, your own saved spots, coordinates and a Nudge Pad for small hops.
     </td>
     <td valign="top">
       <h3>World</h3>
-      Move the sun and moon, the Art Book look, glow and dim, and Unlock All for the friendship tree.
+      Move the sun and moon, the Art Book look, glow and dim, Hide Game UI, and Unlock All for the friendship tree.
     </td>
     <td valign="top">
-      <h3>Fully redesigned</h3>
-      Every page was rebuilt. Click any number to type it in. Dark mode and a size slider are in Settings.
+      <h3>Portable Closet</h3>
+      Open the closets from anywhere, with a reach slider so it only grabs what you want.
     </td>
   </tr>
 </table>
 
 ---
 
-## A peek inside
+## Couple peeks
 
 <table>
   <tr>
-    <td width="50%"><img src="images/automation.png" alt="Automation"><p align="center"><b>Automation</b><br><sub>candle runs, solo or with friends</sub></p></td>
-    <td width="50%"><img src="images/nearby.png" alt="Nearby"><p align="center"><b>Nearby</b><br><sub>find candles, plants, dyes and more</sub></p></td>
+    <td width="50%"><img src="images/outfits.png" alt="Outfits"><p align="center"><b>Outfits</b><br><sub>Save, sort and wear your outfits</sub></p></td>
+    <td width="50%"><img src="images/social.png" alt="Social"><p align="center"><b>Social</b><br><sub>Players here, Watch and friendship offers</sub></p></td>
   </tr>
   <tr>
-    <td><img src="images/world-rules.png" alt="World"><p align="center"><b>World</b><br><sub>world rules, visibility, sun and Art Book</sub></p></td>
-    <td><img src="images/esp.png" alt="ESP"><p align="center"><b>ESP</b><br><sub>markers for everything around you</sub></p></td>
+    <td><img src="images/automation.png" alt="Automation"><p align="center"><b>Automation</b><br><sub>Candle runs, solo or with Friends</sub></p></td>
+    <td><img src="images/nearby.png" alt="Nearby"><p align="center"><b>Nearby</b><br><sub>Find candles, plants, dyes and more</sub></p></td>
   </tr>
   <tr>
-    <td><img src="images/toybox.png" alt="Toybox"><p align="center"><b>Toybox</b><br><sub>messages, hidden menus, effects</sub></p></td>
-    <td><img src="images/settings.png" alt="Settings"><p align="center"><b>Settings</b><br><sub>size, opacity, dark mode, keys</sub></p></td>
+    <td><img src="images/world-rules.png" alt="World"><p align="center"><b>World</b><br><sub>World rules, visibility, sun and Art Book</sub></p></td>
+    <td><img src="images/esp.png" alt="ESP"><p align="center"><b>ESP</b><br><sub>Markers for everything around you</sub></p></td>
+  </tr>
+  <tr>
+    <td><img src="images/toybox.png" alt="Toybox"><p align="center"><b>Toybox</b><br><sub>Messages, hidden menus, effects</sub></p></td>
+    <td><img src="images/settings.png" alt="Settings"><p align="center"><b>Settings</b><br><sub>Language, size, opacity, dark mode, keys</sub></p></td>
   </tr>
 </table>
 
 ---
 
 ## What's on the menu
+
+> [!TIP]
+> Can't find something? Use the **search bar** at the top of the menu's sidebar.
 
 <details open>
 <summary><b>Player</b></summary>
@@ -101,13 +123,37 @@
 | | |
 |---|---|
 | **Movement** | Super Flight, Super Run, Super Jump, Super Launch, SuperSlidey and Fast Flap, each with a slider (click any value to type it in) |
-| **Modes** | Crawl Mode, Scooter Mode |
-| **Protection** | Infinite Energy, No Drain, Infinite Oxygen, Anti Krill, Anti AFK, Free Zoom |
+| **Modes** | Crawl Mode, Scooter Mode, **Jesus Mode** (walk on water), Bounce |
+| **Camera** | Free Zoom, **Lock Camera Position**, **Free Cam** (fly the camera with WASD) |
+| **Protection** | Infinite Energy, No Drain, Infinite Oxygen, Anti Krill, Anti AFK |
+| **Winged Light** | Drop (loses real light) or Fake drop (just for show) |
 | **Elder armor** | Armor Immunity, Repair Elder Armor, Break Elder Armor |
 | **Appearance** | Fake Cape Level, Remove Cape, iOS Headphones, Unlimited Fireworks, Spell Emitter |
 | **Avatar effects** | Rainbow, Spirit Shader, Inner Glow, Tattered Cape, Eden Glider, Child of Light |
-| **Forms** | Cat, Chibi, Crab, Rainbow Trail, Husk Look, Bounce |
+| **Forms & spells** | Cat, Chibi, Crab, Rainbow Trail, Spells Off |
 | **Extras** | Unlight Avatar, Kill Avatar |
+</details>
+
+<details open>
+<summary><b>Outfits</b> <sup>NEW</sup></summary>
+<br>
+
+- Save what you're wearing with a name (up to 256 outfits)
+- Every saved outfit shows its cape and all ten slots with Sky's own item icons
+- **Wear** it again in one click: clothes and dyes
+- Drag outfits to reorder them, Rename them, Replace them with what you're wearing, or Delete them (Replace and Delete ask twice)
+</details>
+
+<details open>
+<summary><b>Social</b> <sup>NEW</sup></summary>
+<br>
+
+| | |
+|---|---|
+| **Players here** | See who's around, Teleport to them, **Watch** them with their camera, or send a **Shared drop** of winged light at them (everyone sees it, nobody loses any) |
+| **You offer them** | Keep any friendship offer up for the player you pick, at any level, with or without the offering pose |
+| **They offer you** | Have them offer you a hand hold, a piggyback or a princess carry (on your screen) |
+| **Normal offers** | Offering someone something the normal way always goes first, and your kept offer comes right back after |
 </details>
 
 <details open>
@@ -119,7 +165,7 @@
 | **Rules** | Fast Meditate, Read Table Messages, Unlock All, Relationship Abilities, Game Speed, Prevent Session Split |
 | **Disable** | Spirit Gates, Wind Walls, Cutscenes, Gravity, Multiplayer |
 | **Players** | Show All Spirits, Light All Players, Reveal All Players, Hide Other Players, Birthday Krills |
-| **Visibility** | Hide the clouds, terrain, ocean, objects, models, candle flames and more |
+| **Hide** | **Hide Game UI**, plus the clouds, terrain, ocean, objects, models, candle flames and more |
 | **Effects** | World Glow, World Dim, Black & White, Surreal Blue |
 | **Sun & Art** | Move the sun and moon live, the Art Book look (with a "Dear Van Gogh" reset), Giant Flowers, Freeze Time |
 </details>
@@ -131,7 +177,6 @@
 - Jump to places in every level, including the Aviary portals and a few out-of-bounds spots
 - Load any level, with Portal mode and fade options
 - Type in coordinates, save your own spots, Go Back, Reload, and a Nudge Pad for small hops
-- **Players here:** see who's around and hop over to them, or **Watch** them with their camera
 - Title Gate
 </details>
 
@@ -149,9 +194,10 @@
 
 | | |
 |---|---|
-| **Candle Run** | Tick the levels, pick what to burn (candles, plants, dyes), and it does the rest |
+| **Candle Run** | Tick the levels, pick what to burn (candles, plants, dyes), and it does the rest. Lights the red candle too! |
 | **Solo** | Loads each level for you |
-| **Friends** | Walks through the exits, realm by realm, so your friends come with you |
+| **Friends** | Walks through the exits, realm by realm, and waits at load-ins so your friends stay with you |
+| **Run panel** | Shows the level you're in, with Stop, Previous and Next |
 | **Switches** | Auto Burn Candles / Plants / Dyes, Faster Plant Burning, Auto Collect Wax, Auto Collect Fragments |
 </details>
 
@@ -172,7 +218,10 @@
 <br>
 
 - Markers for players, spirits & NPCs, dark plants, dyes, wing lights, Eden deposits, candles, seasonals, tickets, dig spots and krill
+- Spirits show their names on their tags
+- Things that sit together pile up into one tag with a count
 - Every type has its own max distance, and turns into a pointer when it's off-screen
+- Tags in Cream or Dark glass, or the Legacy motes style
 - Labels (numbered like the Nearby list), distance, guide lines, glow, scale by distance, overlay and text size
 </details>
 
@@ -180,9 +229,11 @@
 <summary><b>Settings</b></summary>
 <br>
 
+- **Language:** English, Українська, Русский, 日本語, 简体中文, 繁體中文, Bahasa Indonesia, Español, Français, Tiếng Việt
 - Remembers your toggles between sessions
 - Menu size (75-250%), opacity and **Dark mode**
-- Change the menu key, the candle run keys and the Watch key
+- Load-in hold, so saved toggles wait until you've fully loaded in
+- Change the menu key, the candle run keys and the Leave Watch key
 - Reset buttons for when you mess something up ^^
 </details>
 
@@ -194,7 +245,7 @@
 |:---:|---|
 | **1** | Grab the newest **`MoonasBakery-vX.X.X.exe`** from the [Releases](../../releases/latest) page. |
 | **2** | Run it. Windows will probably warn you, because the loader isn't code-signed. Click **More info → Run anyway**. |
-| **3** | Pick a folder for the mod. It makes a `Moona's Bakery` folder in there. |
+| **3** | Pick your language, then a folder for the mod. It makes a `Moona's Bakery` folder in there. |
 | **4** | Hit **Play Sky**, or **Wait for Sky** and start Sky yourself. The loader does the rest. |
 | **5** | In game, press **Insert** to open the menu (you can change this key in the loader or in Settings). |
 
@@ -227,15 +278,14 @@ On launch, the loader sends an anonymous ping with a random install ID so I can 
 
 Open an [Issue](../../issues) and tell me:
 
-- what you were doing
-- what happened vs. what you expected
-- your Sky version (it's on the loader screen)
-- if the game crashed, attach `BakeryCrash.log` from your `Moona's Bakery` folder (it's plain text, no personal info)
+- What you were doing
+- What happened vs. what you expected
+- Your Sky version (it's on the loader screen)
+- If the game crashed, attach `BakeryCrash.log` from your `Moona's Bakery` folder (it's plain text, no personal info)
 
 ---
 
 <p align="center">
-  <b>Oh, and feel free to join my Discord server!!</b><br>
-  <sub>Although, it's still new-</sub><br><br>
-  <a href="https://discord.gg/xpdDNs3nga"><img src="https://img.shields.io/badge/Join%20the%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord"></a>
+  <b>Oh, and come hang out in my Discord!!</b><br><br>
+  <a href="https://discord.gg/xpdDNs3nga"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=3b2a20" alt="Join the Discord"></a>
 </p>

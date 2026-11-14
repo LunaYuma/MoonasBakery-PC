@@ -9,33 +9,34 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/LunaYuma/MoonasBakery-Sky?style=for-the-badge&label=Download&logo=github&color=8b5e3c&labelColor=3b2a20" alt="Download"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/LunaYuma/MoonasBakery-PC?style=for-the-badge&label=Download&logo=github&color=8b5e3c&labelColor=3b2a20" alt="Download"></a>
   <a href="https://discord.gg/xpdDNs3nga"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=3b2a20" alt="Join the Discord"></a>
   <a href="https://ko-fi.com/moonasbakery"><img src="https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20croissant-c98f5b?style=for-the-badge&logo=kofi&logoColor=white&labelColor=3b2a20" alt="Buy me a croissant on Ko-fi"></a>
 </p>
 
 <p align="center">
-  <a href="../../releases"><img src="https://img.shields.io/github/downloads/LunaYuma/MoonasBakery-Sky/total?style=flat-square&label=Downloads&color=c98f5b&labelColor=3b2a20" alt="Downloads"></a>
+  <a href="../../releases"><img src="https://img.shields.io/github/downloads/LunaYuma/MoonasBakery-PC/total?style=flat-square&label=Downloads&color=c98f5b&labelColor=3b2a20" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/Sky-0.35.2.426499-e8c9a0?style=flat-square&labelColor=3b2a20" alt="Sky version">
   <img src="https://img.shields.io/badge/Steam-Windows-8b5e3c?style=flat-square&logo=steam&logoColor=white&labelColor=3b2a20" alt="Steam, Windows">
   <img src="https://img.shields.io/badge/Price-Free%20forever-c98f5b?style=flat-square&labelColor=3b2a20" alt="Free forever">
 </p>
 
 <p align="center">
-  <a href="#Couple peeks"><b>Screenshots</b></a>
+  <a href="#couple-peeks"><b>Screenshots</b></a>
   &nbsp;&bull;&nbsp;
   <a href="#how-to-use-it"><b>How to use it</b></a>
   &nbsp;&bull;&nbsp;
   <a href="../../issues"><b>Report a bug</b></a>
+  &nbsp;&bull;&nbsp;
+  <a href="https://github.com/LunaYuma/MoonasBakery-Android"><b>Android version</b></a>
 </p>
 
 > [!IMPORTANT]
 > **Moona's Bakery is free. It always has been.** If you paid for it, you got scammed!! Only get it from this repo or my [Discord](https://discord.gg/xpdDNs3nga).
 >
 > Works with Sky **0.35.2.426499** (Steam, Windows). When Sky updates, I'll know! Just wait for a new release.
-
----
-
+>
+> Looking for **Android**? The Bakery runs there too, through Canvas! Grab it from [MoonasBakery-Android](https://github.com/LunaYuma/MoonasBakery-Android).
 
 ---
 
@@ -262,7 +263,7 @@
 
 - This mod is **not affiliated with or endorsed by thatgamecompany**.
 - I only add features I've tested myself.
-- **Windows only** for now. Linux/Proton isn't supported (yet!).
+- This is the **PC version** (Windows). Linux/Proton isn't supported (yet!). Android has its own repo: [MoonasBakery-Android](https://github.com/LunaYuma/MoonasBakery-Android).
 - When Sky updates, the mod stops working until I put out a new build. Watch this repo to get notified.
 
 <details>

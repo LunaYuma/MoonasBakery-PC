@@ -93,24 +93,24 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="images/music.png" alt="Music"><p align="center"><b>Music</b><br><sub>Multi-instrument player, 18 starter sheets, Mini Player &amp; recorder</sub></p></td>
-    <td width="50%"><img src="images/friends.png" alt="Friends"><p align="center"><b>Friends</b><br><sub>Your Constellation list, light gifting and hearts</sub></p></td>
+    <td width="50%" valign="top"><img src="images/music.png" alt="Music"><p align="center"><b>Music</b><br><sub>Multi-instrument player, starter sheets &amp; recorder</sub></p></td>
+    <td width="50%" valign="top"><img src="images/friends.png" alt="Friends"><p align="center"><b>Friends</b><br><sub>Constellation list, light gifting &amp; hearts</sub></p></td>
   </tr>
   <tr>
-    <td><img src="images/world-dark.png" alt="World (Dark Mode)"><p align="center"><b>World &amp; Dark Mode</b><br><sub>Ghost Crowd, Five-Band Sky Palette, Camera Lens &amp; espresso dark theme</sub></p></td>
-    <td><img src="images/player.png" alt="Player"><p align="center"><b>Player</b><br><sub>Movement, Cape-Recharge Pads, Invisible Cape, Size Dial &amp; Pocket Mirror</sub></p></td>
+    <td width="50%" valign="top"><img src="images/world-dark.png" alt="World (Dark Mode)"><p align="center"><b>World (Dark Mode)</b><br><sub>Ghost Crowd, Sky Palette &amp; espresso dark theme</sub></p></td>
+    <td width="50%" valign="top"><img src="images/player.png" alt="Player"><p align="center"><b>Player</b><br><sub>Invisible Cape, Size Dial &amp; Pocket Mirror</sub></p></td>
   </tr>
   <tr>
-    <td><img src="images/outfits.png" alt="Outfits"><p align="center"><b>Outfits</b><br><sub>Save, sort, wear and randomize your outfits</sub></p></td>
-    <td><img src="images/dyes.png" alt="Dyes"><p align="center"><b>Dyes</b><br><sub>Dye what you wear, only on your screen</sub></p></td>
+    <td width="50%" valign="top"><img src="images/outfits.png" alt="Outfits"><p align="center"><b>Outfits</b><br><sub>Save, sort, wear and randomize your outfits</sub></p></td>
+    <td width="50%" valign="top"><img src="images/dyes.png" alt="Dyes"><p align="center"><b>Dyes</b><br><sub>Dye what you wear, only on your screen</sub></p></td>
   </tr>
   <tr>
-    <td><img src="images/social.png" alt="Social"><p align="center"><b>Social</b><br><sub>Players here, Bond %, Watch, offers and sends</sub></p></td>
-    <td><img src="images/automation.png" alt="Automation"><p align="center"><b>Automation</b><br><sub>Candle runs, solo or with Friends</sub></p></td>
+    <td width="50%" valign="top"><img src="images/social.png" alt="Social"><p align="center"><b>Social</b><br><sub>Players here, Bond %, Watch, offers &amp; sends</sub></p></td>
+    <td width="50%" valign="top"><img src="images/automation.png" alt="Automation"><p align="center"><b>Automation</b><br><sub>Candle runs, solo or with Friends</sub></p></td>
   </tr>
   <tr>
-    <td><img src="images/esp.png" alt="ESP"><p align="center"><b>ESP</b><br><sub>Markers for everything around you, collected items dimmed</sub></p></td>
-    <td><img src="images/toybox.png" alt="Toybox"><p align="center"><b>Toybox</b><br><sub>Show All IAPs, messages, hidden menus and effects</sub></p></td>
+    <td width="50%" valign="top"><img src="images/esp.png" alt="ESP"><p align="center"><b>ESP</b><br><sub>Markers for everything around you, collected dimmed</sub></p></td>
+    <td width="50%" valign="top"><img src="images/toybox.png" alt="Toybox"><p align="center"><b>Toybox</b><br><sub>Show All IAPs, messages, hidden menus &amp; effects</sub></p></td>
   </tr>
 </table>
 
